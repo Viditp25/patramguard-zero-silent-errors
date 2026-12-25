@@ -1,0 +1,42 @@
+{
+  "doc_id": "degraded_10",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_10.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Brahmaputra Paper Mills",
+    "invoice_date": "2026-05-19",
+    "gstin": "18AAACB8899J1Z0",
+    "line_items": [
+      {
+        "description": "UPS Battery Module 12V 26Ah",
+        "qty": 3.0,
+        "unit_price": 3326.79,
+        "amount": 9980.37
+      },
+      {
+        "description": "Cloud GPU Compute Hours (Pack)",
+        "qty": 4.0,
+        "unit_price": 8013.96,
+        "amount": 32055.84
+      },
+      {
+        "description": "Industrial Barcode Scanner",
+        "qty": 1.0,
+        "unit_price": 4577.07,
+        "amount": 4577.07
+      }
+    ],
+    "subtotal": 46613.28,
+    "cgst": 4195.2,
+    "sgst": 4195.2,
+    "igst": 0.0,
+    "grand_total": 55003.68,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=1.33deg, blur+contrast+noise"
+}

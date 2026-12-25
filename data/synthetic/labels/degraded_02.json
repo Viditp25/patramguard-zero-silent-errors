@@ -1,0 +1,36 @@
+{
+  "doc_id": "degraded_02",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_02.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Narmada Cloud Compute LLP",
+    "invoice_date": "2026-10-26",
+    "gstin": "27AAACN5678M1Z2",
+    "line_items": [
+      {
+        "description": "Precision Vernier Caliper",
+        "qty": 5.0,
+        "unit_price": 1685.65,
+        "amount": 8428.25
+      },
+      {
+        "description": "Industrial Barcode Scanner",
+        "qty": 5.0,
+        "unit_price": 4784.19,
+        "amount": 23920.95
+      }
+    ],
+    "subtotal": 32349.2,
+    "cgst": 2911.43,
+    "sgst": 2911.43,
+    "igst": 0.0,
+    "grand_total": 38172.06,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=1.01deg, blur+contrast+noise"
+}

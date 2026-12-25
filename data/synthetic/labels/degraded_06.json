@@ -1,0 +1,48 @@
+{
+  "doc_id": "degraded_06",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_06.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Deccan AgriTech Solutions",
+    "invoice_date": "2026-12-03",
+    "gstin": "29AAACD2345T1Z9",
+    "line_items": [
+      {
+        "description": "Stainless Steel Fastener Kit",
+        "qty": 2.0,
+        "unit_price": 865.74,
+        "amount": 1731.48
+      },
+      {
+        "description": "A4 Thermal Paper Rolls (Box of 50)",
+        "qty": 5.0,
+        "unit_price": 1415.92,
+        "amount": 7079.6
+      },
+      {
+        "description": "Precision Vernier Caliper",
+        "qty": 1.0,
+        "unit_price": 1873.97,
+        "amount": 1873.97
+      },
+      {
+        "description": "LED High-Bay Luminaire 100W",
+        "qty": 2.0,
+        "unit_price": 2807.64,
+        "amount": 5615.28
+      }
+    ],
+    "subtotal": 16300.33,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2934.06,
+    "grand_total": 19234.39,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=1.07deg, blur+contrast+noise"
+}

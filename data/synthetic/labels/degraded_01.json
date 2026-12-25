@@ -1,0 +1,36 @@
+{
+  "doc_id": "degraded_01",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_01.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Kaveri Office Supplies Pvt Ltd",
+    "invoice_date": "2026-12-16",
+    "gstin": "29AABCK1234F1Z5",
+    "line_items": [
+      {
+        "description": "Corrugated Shipping Cartons (100x)",
+        "qty": 3.0,
+        "unit_price": 2864.91,
+        "amount": 8594.73
+      },
+      {
+        "description": "Annual Calibration Service Fee",
+        "qty": 4.0,
+        "unit_price": 5151.24,
+        "amount": 20604.96
+      }
+    ],
+    "subtotal": 29199.69,
+    "cgst": 2627.97,
+    "sgst": 2627.97,
+    "igst": 0.0,
+    "grand_total": 34455.63,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=2.50deg, blur+contrast+noise"
+}

@@ -1,0 +1,48 @@
+{
+  "doc_id": "degraded_07",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_07.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Satpura Industrial Hardware",
+    "invoice_date": "2026-03-06",
+    "gstin": "23AAACS6789B1Z3",
+    "line_items": [
+      {
+        "description": "Cloud GPU Compute Hours (Pack)",
+        "qty": 5.0,
+        "unit_price": 8529.93,
+        "amount": 42649.65
+      },
+      {
+        "description": "Stainless Steel Fastener Kit",
+        "qty": 1.0,
+        "unit_price": 946.01,
+        "amount": 946.01
+      },
+      {
+        "description": "Corrugated Shipping Cartons (100x)",
+        "qty": 2.0,
+        "unit_price": 3056.65,
+        "amount": 6113.3
+      },
+      {
+        "description": "Precision Vernier Caliper",
+        "qty": 3.0,
+        "unit_price": 1879.56,
+        "amount": 5638.68
+      }
+    ],
+    "subtotal": 55347.64,
+    "cgst": 4981.29,
+    "sgst": 4981.29,
+    "igst": 0.0,
+    "grand_total": 65310.22,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=3.00deg, blur+contrast+noise"
+}

@@ -1,0 +1,36 @@
+{
+  "doc_id": "degraded_09",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_09.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Aravalli Lab Instruments",
+    "invoice_date": "2026-06-28",
+    "gstin": "08AAACA4455H1Z6",
+    "line_items": [
+      {
+        "description": "LED High-Bay Luminaire 100W",
+        "qty": 5.0,
+        "unit_price": 3019.36,
+        "amount": 15096.8
+      },
+      {
+        "description": "UPS Battery Module 12V 26Ah",
+        "qty": 2.0,
+        "unit_price": 3338.72,
+        "amount": 6677.44
+      }
+    ],
+    "subtotal": 21774.24,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 3919.36,
+    "grand_total": 25693.6,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=1.30deg, blur+contrast+noise"
+}

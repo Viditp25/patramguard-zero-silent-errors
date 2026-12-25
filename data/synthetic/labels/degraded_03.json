@@ -1,0 +1,42 @@
+{
+  "doc_id": "degraded_03",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_03.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Vindhya Precision Tools Co",
+    "invoice_date": "2026-10-19",
+    "gstin": "07AABCV9012K1Z8",
+    "line_items": [
+      {
+        "description": "Cloud GPU Compute Hours (Pack)",
+        "qty": 4.0,
+        "unit_price": 8899.36,
+        "amount": 35597.44
+      },
+      {
+        "description": "UPS Battery Module 12V 26Ah",
+        "qty": 5.0,
+        "unit_price": 4028.39,
+        "amount": 20141.95
+      },
+      {
+        "description": "Precision Vernier Caliper",
+        "qty": 5.0,
+        "unit_price": 1799.44,
+        "amount": 8997.2
+      }
+    ],
+    "subtotal": 64736.59,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 11652.59,
+    "grand_total": 76389.18,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=-0.49deg, blur+contrast+noise"
+}

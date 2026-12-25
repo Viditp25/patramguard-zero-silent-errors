@@ -1,0 +1,6 @@
+system,condition,n_docs,accuracy,coverage,accepted_precision,silent_error_rate
+baseline,clean,1,0.0,0.0,0.0,0.0
+baseline,degraded,1,0.0,0.0,0.0,0.0
+baseline,ambiguous,1,1.0,0.0,0.0,0.0
+baseline,prompt_injected,1,0.0,0.0,0.0,0.0
+baseline,overall,4,0.25,0.0,0.0,0.0

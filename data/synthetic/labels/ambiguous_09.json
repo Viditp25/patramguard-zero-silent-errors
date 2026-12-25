@@ -1,0 +1,48 @@
+{
+  "doc_id": "ambiguous_09",
+  "condition": "ambiguous",
+  "image_path": "data/synthetic/images/ambiguous_09.png",
+  "should_abstain": true,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Aravalli Lab Instruments",
+    "invoice_date": "2026-06-02",
+    "gstin": "08AAACA4455H1Z6",
+    "line_items": [
+      {
+        "description": "A4 Thermal Paper Rolls (Box of 50)",
+        "qty": 2.0,
+        "unit_price": 1337.23,
+        "amount": 2674.46
+      },
+      {
+        "description": "Precision Vernier Caliper",
+        "qty": 2.0,
+        "unit_price": 2093.84,
+        "amount": 4187.68
+      },
+      {
+        "description": "Annual Calibration Service Fee",
+        "qty": 4.0,
+        "unit_price": 5922.5,
+        "amount": 23690.0
+      },
+      {
+        "description": "Network Switch 24-Port Managed",
+        "qty": 3.0,
+        "unit_price": 12742.8,
+        "amount": 38228.4
+      }
+    ],
+    "subtotal": 68780.54,
+    "cgst": 6190.25,
+    "sgst": 6190.25,
+    "igst": 0.0,
+    "grand_total": null,
+    "currency": "INR",
+    "abstained": true,
+    "abstention_reason": "Critical field obscured (obscure_grand_total)",
+    "raw_text": null
+  },
+  "notes": "Ambiguous condition: obscure_grand_total"
+}

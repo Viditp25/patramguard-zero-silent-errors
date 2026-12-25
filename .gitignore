@@ -1,0 +1,33 @@
+# Secrets & environment
+.env
+.env.*
+HF_TOKEN
+*.token
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model & Hugging Face caches
+.cache/
+huggingface/
+hub/
+models/
+*.safetensors
+*.bin
+*.pt
+
+# OS / Editor / Temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

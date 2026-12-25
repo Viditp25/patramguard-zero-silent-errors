@@ -1,0 +1,36 @@
+{
+  "doc_id": "degraded_04",
+  "condition": "degraded",
+  "image_path": "data/synthetic/images/degraded_04.png",
+  "should_abstain": false,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Godavari Logistics & Freight",
+    "invoice_date": "2026-07-13",
+    "gstin": "36AAACG3456P1Z1",
+    "line_items": [
+      {
+        "description": "UPS Battery Module 12V 26Ah",
+        "qty": 4.0,
+        "unit_price": 3252.72,
+        "amount": 13010.88
+      },
+      {
+        "description": "Precision Vernier Caliper",
+        "qty": 1.0,
+        "unit_price": 1845.07,
+        "amount": 1845.07
+      }
+    ],
+    "subtotal": 14855.95,
+    "cgst": 1337.04,
+    "sgst": 1337.04,
+    "igst": 0.0,
+    "grand_total": 17530.03,
+    "currency": "INR",
+    "abstained": false,
+    "abstention_reason": null,
+    "raw_text": null
+  },
+  "notes": "Degraded: rot=-2.56deg, blur+contrast+noise"
+}

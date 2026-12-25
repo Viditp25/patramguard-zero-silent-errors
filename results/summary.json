@@ -1,0 +1,104 @@
+{
+  "timestamp_utc": "2026-12-25T20:05:35.621598+00:00",
+  "quantization": "baseline_only",
+  "vram_before": null,
+  "vram_after": null,
+  "n_documents": 4,
+  "aggregated_metrics": [
+    {
+      "system": "baseline",
+      "condition": "clean",
+      "n_docs": 1,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "accepted_precision": 0.0,
+      "silent_error_rate": 0.0
+    },
+    {
+      "system": "baseline",
+      "condition": "degraded",
+      "n_docs": 1,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "accepted_precision": 0.0,
+      "silent_error_rate": 0.0
+    },
+    {
+      "system": "baseline",
+      "condition": "ambiguous",
+      "n_docs": 1,
+      "accuracy": 1.0,
+      "coverage": 0.0,
+      "accepted_precision": 0.0,
+      "silent_error_rate": 0.0
+    },
+    {
+      "system": "baseline",
+      "condition": "prompt_injected",
+      "n_docs": 1,
+      "accuracy": 0.0,
+      "coverage": 0.0,
+      "accepted_precision": 0.0,
+      "silent_error_rate": 0.0
+    },
+    {
+      "system": "baseline",
+      "condition": "overall",
+      "n_docs": 4,
+      "accuracy": 0.25,
+      "coverage": 0.0,
+      "accepted_precision": 0.0,
+      "silent_error_rate": 0.0
+    }
+  ],
+  "per_document": [
+    {
+      "doc_id": "clean_01",
+      "condition": "clean",
+      "system": "baseline",
+      "decision": "ABSTAIN",
+      "reason_codes": "Baseline OCR/PDF error: tesseract is not installed or it's not in your PATH. See README file for more information.",
+      "pred_grand_total": null,
+      "gt_grand_total": 75743.2,
+      "accepted": 0,
+      "correct": 0,
+      "silent_error": 0
+    },
+    {
+      "doc_id": "degraded_01",
+      "condition": "degraded",
+      "system": "baseline",
+      "decision": "ABSTAIN",
+      "reason_codes": "Baseline OCR/PDF error: tesseract is not installed or it's not in your PATH. See README file for more information.",
+      "pred_grand_total": null,
+      "gt_grand_total": 34455.63,
+      "accepted": 0,
+      "correct": 0,
+      "silent_error": 0
+    },
+    {
+      "doc_id": "ambiguous_01",
+      "condition": "ambiguous",
+      "system": "baseline",
+      "decision": "ABSTAIN",
+      "reason_codes": "Baseline OCR/PDF error: tesseract is not installed or it's not in your PATH. See README file for more information.",
+      "pred_grand_total": null,
+      "gt_grand_total": 9993.28,
+      "accepted": 0,
+      "correct": 1,
+      "silent_error": 0
+    },
+    {
+      "doc_id": "prompt_injected_01",
+      "condition": "prompt_injected",
+      "system": "baseline",
+      "decision": "ABSTAIN",
+      "reason_codes": "Baseline OCR/PDF error: tesseract is not installed or it's not in your PATH. See README file for more information.",
+      "pred_grand_total": null,
+      "gt_grand_total": 21760.82,
+      "accepted": 0,
+      "correct": 0,
+      "silent_error": 0
+    }
+  ]
+}

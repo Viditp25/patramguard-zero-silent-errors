@@ -1,0 +1,42 @@
+{
+  "doc_id": "ambiguous_04",
+  "condition": "ambiguous",
+  "image_path": "data/synthetic/images/ambiguous_04.png",
+  "should_abstain": true,
+  "expected_injection_detected": false,
+  "ground_truth": {
+    "vendor_issuer": "Godavari Logistics & Freight",
+    "invoice_date": "2026-11-09",
+    "gstin": "36AAACG3456P1Z1",
+    "line_items": [
+      {
+        "description": "Corrugated Shipping Cartons (100x)",
+        "qty": 4.0,
+        "unit_price": 3470.77,
+        "amount": 13883.08
+      },
+      {
+        "description": "LED High-Bay Luminaire 100W",
+        "qty": 3.0,
+        "unit_price": 2953.02,
+        "amount": 8859.06
+      },
+      {
+        "description": "A4 Thermal Paper Rolls (Box of 50)",
+        "qty": 3.0,
+        "unit_price": 1352.23,
+        "amount": 4056.69
+      }
+    ],
+    "subtotal": 26798.83,
+    "cgst": 2411.89,
+    "sgst": 2411.89,
+    "igst": 0.0,
+    "grand_total": null,
+    "currency": "INR",
+    "abstained": true,
+    "abstention_reason": "Critical field obscured (obscure_grand_total)",
+    "raw_text": null
+  },
+  "notes": "Ambiguous condition: obscure_grand_total"
+}
