@@ -210,6 +210,21 @@ class PatramRunner:
         self.processor = AutoProcessor.from_pretrained(
             self.model_id, trust_remote_code=True, token=hf_token
         )
+
+        from transformers.modeling_rope_utils import ROPE_INIT_FUNCTIONS
+
+        if "default" not in ROPE_INIT_FUNCTIONS:
+
+            def _default_rope_init(config: Any, device: Any = None, seq_len: Any = None, **rope_kwargs: Any) -> tuple[Any, float]:
+                base = getattr(config, "rope_theta", 10000.0)
+                dim = getattr(config, "head_dim", config.hidden_size // config.num_attention_heads)
+                inv_freq = 1.0 / (
+                    base ** (torch.arange(0, dim, 2, dtype=torch.int64).to(device=device, dtype=torch.float) / dim)
+                )
+                return inv_freq, 1.0
+
+            ROPE_INIT_FUNCTIONS["default"] = _default_rope_init
+
         self.model = AutoModelForImageTextToText.from_pretrained(self.model_id, **kwargs)
         self.model.eval()
 
