@@ -187,6 +187,26 @@ class PatramRunner:
                 bnb_4bit_use_double_quant=True,
             )
 
+        from transformers.processing_utils import ProcessorMixin
+
+        if not getattr(ProcessorMixin.__init__, "_patram_patched", False):
+            _orig_processor_init = ProcessorMixin.__init__
+            _patram_extra_kwargs = (
+                "image_use_col_tokens",
+                "use_single_crop_col_tokens",
+                "use_single_crop_start_token",
+                "video_use_col_tokens",
+                "use_frame_special_tokens",
+            )
+
+            def _patched_processor_init(self_proc: Any, *p_args: Any, **p_kwargs: Any) -> None:
+                for key in _patram_extra_kwargs:
+                    p_kwargs.pop(key, None)
+                _orig_processor_init(self_proc, *p_args, **p_kwargs)
+
+            _patched_processor_init._patram_patched = True  # type: ignore[attr-defined]
+            ProcessorMixin.__init__ = _patched_processor_init  # type: ignore[method-assign]
+
         self.processor = AutoProcessor.from_pretrained(
             self.model_id, trust_remote_code=True, token=hf_token
         )
