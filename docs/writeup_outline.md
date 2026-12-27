@@ -20,19 +20,19 @@ Automated invoice and financial table extraction fails catastrophically when mod
   1. `baseline` (`pdfplumber` / `pytesseract` + regex parser)
   2. `patram_raw` (`bharatgenai/Patram1.5-7B` raw JSON)
   3. `patram_verified` (`bharatgenai/Patram1.5-7B` + `src/verifier.py`)
-- **Hardware / Precision**: `[TO BE FILLED AFTER REAL RUN — e.g., L4 24GB BF16 / RTX 5050 8GB 4-bit]`
+- **Hardware / Precision**: `[PENDING REAL COLAB RUN — e.g., T4 16GB 4-bit / L4 24GB BF16]`
 
-## 4. Results (`[TO BE FILLED AFTER REAL RUN]`)
+## 4. Results (`[PENDING REAL COLAB RUN]`)
 | System | Condition | Accuracy | Coverage | Accepted Precision | Silent-Error Rate |
 |---|---|---:|---:|---:|---:|
-| baseline | overall | `[TO BE FILLED]` | `[TO BE FILLED]` | `[TO BE FILLED]` | `[TO BE FILLED]` |
-| patram_raw | overall | `[TO BE FILLED]` | `[TO BE FILLED]` | `[TO BE FILLED]` | `[TO BE FILLED]` |
-| patram_verified | overall | `[TO BE FILLED]` | `[TO BE FILLED]` | `[TO BE FILLED]` | `[TO BE FILLED]` |
+| baseline | overall | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` |
+| patram_raw | overall | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` |
+| patram_verified | overall | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` |
 
 *(Attach `results/accuracy_and_silent_errors.png` and `results/precision_coverage_tradeoff.png` after running `eval.py`.)*
 
-## 5. Observed Failure Modes (`[TO BE FILLED AFTER REAL RUN]`)
-- `[TO BE FILLED AFTER REAL RUN — 3 concrete examples from results/summary.json]`
+## 5. Observed Failure Modes (`[PENDING REAL COLAB RUN]`)
+- `[PENDING REAL COLAB RUN — 3 concrete examples from results/summary.json]`
 
 ## 6. Next Steps
 - Add multi-page PDF table stitching and HSN/SAC tax-rate lookup verification.
@@ -56,11 +56,11 @@ Automated invoice and financial table extraction fails catastrophically when mod
 
 - **1:45–2:35 | Live Benchmark & Charts**
   - *Screen*: Terminal running `python eval.py --quantization bf16`, then opening `results/accuracy_and_silent_errors.png` and `results/precision_coverage_tradeoff.png`.
-  - *Narration*: "Here are our real BF16 results comparing `pdfplumber/pytesseract` baseline, raw Patram 1.5, and PatramGuard (`patram_verified`):
-    - Baseline overall accuracy: `[TO BE FILLED AFTER REAL RUN]`, silent-error rate: `[TO BE FILLED AFTER REAL RUN]`.
-    - Raw Patram 1.5 overall accuracy: `[TO BE FILLED AFTER REAL RUN]`, silent-error rate: `[TO BE FILLED AFTER REAL RUN]`.
-    - PatramGuard (`patram_verified`) overall accuracy: `[TO BE FILLED AFTER REAL RUN]`, accepted precision: `[TO BE FILLED AFTER REAL RUN]`, silent-error rate: `[TO BE FILLED AFTER REAL RUN]`."
+  - *Narration*: "Here are our real results comparing `pdfplumber/pytesseract` baseline, raw Patram 1.5, and PatramGuard (`patram_verified`):
+    - Baseline overall accuracy: `[PENDING REAL COLAB RUN]`, silent-error rate: `[PENDING REAL COLAB RUN]`.
+    - Raw Patram 1.5 overall accuracy: `[PENDING REAL COLAB RUN]`, silent-error rate: `[PENDING REAL COLAB RUN]`.
+    - PatramGuard (`patram_verified`) overall accuracy: `[PENDING REAL COLAB RUN]`, accepted precision: `[PENDING REAL COLAB RUN]`, silent-error rate: `[PENDING REAL COLAB RUN]`."
 
 - **2:35–3:00 | Public Sample & Closing**
   - *Screen*: `results/public_sample_summary.json` (`naver-clova-ix/cord-v2`) + GitHub repo link.
-  - *Narration*: "We also verified PatramGuard on a 10-page non-PII public sample from `cord-v2`: `[TO BE FILLED AFTER REAL RUN]`. PatramGuard is lean, reproducible with one `eval.py` command, and turns Patram 1.5 into a self-checking document AI pipeline with zero silent errors."
+  - *Narration*: "We also verified PatramGuard on a 10-page non-PII public sample from `cord-v2`: `[PENDING REAL COLAB RUN]`. PatramGuard is lean, reproducible with one `eval.py` command, and turns Patram 1.5 into a self-checking document AI pipeline with zero silent errors."

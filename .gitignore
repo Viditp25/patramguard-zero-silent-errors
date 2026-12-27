@@ -31,3 +31,4 @@ models/
 Thumbs.db
 *.tmp
 *.log
+results/public_sample_images/

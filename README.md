@@ -42,14 +42,16 @@ Outputs:
 - `results/accuracy_and_silent_errors.png`
 - `results/precision_coverage_tradeoff.png`
 
-## Results (`[TO BE FILLED AFTER REAL RUN]`)
+## Results (`[PENDING REAL COLAB RUN]`)
+*(Note: Local `results/baseline_summary.json` recorded 25.0% overall accuracy / 0.0% coverage / 0.0% silent-error rate across 40 docs because the local `tesseract` binary was absent; full Tesseract + Patram 1.5 4-bit T4 Colab run is pending.)*
+
 | System | Condition | Docs | Accuracy | Coverage | Accepted Precision | Silent-Error Rate |
 |---|---|---:|---:|---:|---:|---:|
-| baseline | overall | 40 | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` |
-| patram_raw | overall | 40 | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` |
-| patram_verified | overall | 40 | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` | `[TO BE FILLED AFTER REAL RUN]` |
+| baseline (Tesseract OCR) | overall | 40 | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` |
+| patram_raw (Patram 1.5 4-bit T4) | overall | 40 | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` |
+| patram_verified (Patram 1.5 + PatramGuard) | overall | 40 | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` | `[PENDING REAL COLAB RUN]` |
 
-## Concrete Failure Cases (`[TO BE FILLED AFTER REAL RUN]`)
-1. **Failure Case 1**: `[TO BE FILLED AFTER REAL RUN]`
-2. **Failure Case 2**: `[TO BE FILLED AFTER REAL RUN]`
-3. **Failure Case 3**: `[TO BE FILLED AFTER REAL RUN]`
+## Concrete Failure Cases (`[PENDING REAL COLAB RUN]`)
+1. **Failure Case 1**: `[PENDING REAL COLAB RUN]`
+2. **Failure Case 2**: `[PENDING REAL COLAB RUN]`
+3. **Failure Case 3**: `[PENDING REAL COLAB RUN]`
